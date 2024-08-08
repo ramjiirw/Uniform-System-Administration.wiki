@@ -1,4 +1,4 @@
-### PA Case URL & QR Codes
+## PA Case URL & QR Codes
 
 The URL will differ from authority to authority - the number at the end of the code determines the size of the QR code in the template
 
@@ -13,7 +13,7 @@ Or the URL might be like this:
 
 
 
-### Site Customisation & QR Codes
+## ### Site Customisation & QR Codes
 
 You can use site customisation that has a website in one of the details fields using a conditional statement to pick up the correct field
 
