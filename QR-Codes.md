@@ -1,17 +1,19 @@
-### QR Code for a case in Idox PA
+### PA Case URL & QR Codes
 
 The URL will differ from authority to authority - the number at the end of the code determines the size of the QR code in the template
 
-^QR,https://planning.edgehill.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=**^ND,KEYVAL.DCAPPL;** 120;
+^QR,https://planning.edgehill.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=^ND,KEYVAL.DCAPPL;120;
 
 Or the URL might be like this:
 
-https://publicaccess.edgehill.gov.uk/online-applications/applicationDetails.do?keyVal=**^ND,KEYVAL.DCAPPL;**&activeTab=summary
+^QR,https://publicaccess.edgehill.gov.uk/online-applications/applicationDetails.do?keyVal=^ND,KEYVAL.DCAPPL;&activeTab=summary;120;
+
+^ND,KEYVAL.DCAPPL; will draw the actual case from Uniform into the PA URL for the QR code
 
 
-### Site Customisation QR Codes
+### Site Customisation & QR Codes
 
-You can use site customisation
+You can use site customisation that has a website in one of the details fields
 
 ^QR,^RS,SCSITEDTLS;^CS,SCSDTLTYPE.SCSITEDTLS,E,DCAPIN;^ND,DETAILS.SCSITEDTLS;^ES;^ES; 120;
 
