@@ -8,7 +8,9 @@ Or the URL might be like this:
 
 ^QR,https://publicaccess.edgehill.gov.uk/online-applications/applicationDetails.do?keyVal=^ND,KEYVAL.DCAPPL;&activeTab=summary;120;
 
+
 ^ND,KEYVAL.DCAPPL; will draw the actual case from Uniform into the PA URL for the QR code
+
 
 
 ### Site Customisation & QR Codes
